@@ -1,6 +1,6 @@
 module github.com/hashicorp/actions-go-build
 
-go 1.24.0
+go 1.25
 
 require (
 	github.com/google/go-cmp v0.7.0
@@ -9,7 +9,7 @@ require (
 	github.com/mitchellh/cli v1.1.5
 	github.com/otiai10/copy v1.14.1
 	github.com/sethvargo/go-envconfig v1.3.0
-	github.com/sethvargo/go-githubactions v1.3.1
+	github.com/sethvargo/go-githubactions v1.4.0
 	golang.org/x/mod v0.29.0
 	golang.org/x/term v0.36.0
 )
